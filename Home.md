@@ -1,1 +1,3 @@
-[report]("C:\Users\Asadullah Rafi\Desktop\report.pdf") Light-Company-Website Report
+# Light Company Web App Report
+### Developers:
+### Aminullah Nazari and Qadir Ali Adalat
