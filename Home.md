@@ -1,3 +1,3 @@
 # Light Company Web App Report
 ### Developers:
-### Aminullah Nazari and Qadir Ali Adalat
+Aminullah Nazari and Qadir Ali Adalat
